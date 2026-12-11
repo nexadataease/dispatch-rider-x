@@ -1,0 +1,12 @@
+{
+  "name": "dispatch-backend",
+  "private": true,
+  "scripts": { "build": "nest build", "start": "nest build && node --env-file=.env dist/main.js" },
+  "dependencies": {
+    "@nestjs/common": "^11", "@nestjs/core": "^11", "@nestjs/platform-express": "^11",
+    "@nestjs/mongoose": "^11", "@nestjs/jwt": "^11", "mongoose": "^8",
+    "firebase-admin": "^13", "bcryptjs": "^3", "class-validator": "^0.14",
+    "class-transformer": "^0.5", "reflect-metadata": "^0.2", "rxjs": "^7"
+  },
+  "devDependencies": { "@nestjs/cli": "^11", "typescript": "^5", "@types/node": "^22", "@types/express": "^5" }
+}

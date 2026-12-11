@@ -1,0 +1,1 @@
+{ "rules": { "tracking": { "$key": { ".read": true, ".write": false } } } }
